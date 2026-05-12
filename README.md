@@ -22,6 +22,29 @@ Sensor nodes are only installed at **major intersections** — gaps in ID number
 
 ---
 
+## Pre-request
+
+- python with the required library
+- CSV dataset of the Bluetooth MAC Address Readers follows the below data format
+
+---
+
+## Data Format
+
+Each CSV has **no header row**. Columns (in order):
+
+| # | Field | Example |
+|---|---|---|
+| 1 | Index (row ID) | `3.0969e+07` |
+| 2 | MAC Device ID (anonymised) | `6.9817e+06` |
+| 3 | Intersection ID | `10128` |
+| 4 | Day of Month | `10` |
+| 5 | Time stamp in Hrs (fractional) | `0.0342` |
+| 6 | Duration in seconds (dwell time) | `77` |
+
+MAC addresses are pre-hashed by the data provider — no personal information is present.
+---
+
 ## Repository Structure
 
 ```
@@ -72,22 +95,7 @@ python filter_v4_2.py
 
 Plots are saved to `./plots/`. To change the time-bin width, edit `bin_size_min` at the top of `filter_v4_2.py`.
 
----
 
-## Data Format
-
-Each CSV has **no header row**. Columns (in order):
-
-| # | Field | Example |
-|---|---|---|
-| 1 | Index (row ID) | `3.0969e+07` |
-| 2 | MAC Device ID (anonymised) | `6.9817e+06` |
-| 3 | Intersection ID | `10128` |
-| 4 | Day of Month | `10` |
-| 5 | Time stamp in Hrs (fractional) | `0.0342` |
-| 6 | Duration in seconds (dwell time) | `77` |
-
-MAC addresses are pre-hashed by the data provider — no personal information is present.
 
 ---
 
