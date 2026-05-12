@@ -52,7 +52,7 @@ MAC addresses are pre-hashed by the data provider — no personal information is
 ├── filter_v4_1.py       # Steps 1, 2, 5 — Load, clean, filter, plot
 ├── filter_v4_2.py       # Steps 3, 4   — Segment summary, HA/EWMA prediction
 ├── data/                # Raw CSV files (BT2016_Sep_*.csv) — not committed
-├── plots/               # Output figures — generated at runtime
+├── plots/               # Output figures — generated at runtime, sample plots are generated in this repo for demo purpose
 └── README.md
 ```
 
